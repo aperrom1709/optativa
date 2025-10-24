@@ -1,0 +1,25 @@
+
+ion-card img {
+    display: block; 
+    width: 25%; 
+    height: auto; 
+    border-radius: 10px 10px 0 0; 
+}
+
+:host {
+    display: block;
+    margin-bottom: 16px;
+    
+ 
+    background-color: #e0f7fa;
+}
+
+
+ion-card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin: 10px; 
+    
+    
+}
+

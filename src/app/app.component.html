@@ -1,0 +1,21 @@
+<div *ngFor="let reparacion of reparaciones">
+  <ion-card 
+    [class.reparacion-finalizada]="reparacion.estado === 'Finalizada'"
+    [class.reparacion-pendiente]="reparacion.estado === 'Pendiente'">
+    
+    <ion-card-header>
+      <ion-card-title>Reparación ID: {{ reparacion.id }}</ion-card-title> 
+      <ion-card-subtitle>Cliente: {{ reparacion.cliente }}</ion-card-subtitle>
+    </ion-card-header>
+
+    <img [src]="reparacion.fotoUrl" [alt]="'Foto de ' + reparacion.vehiculo" />
+    
+    <ion-card-content>
+      <p>Vehículo: {{ reparacion.vehiculo }} - {{ reparacion.modelo }}</p>
+      <p>Estado: <strong>{{ reparacion.estado }}</strong></p>
+      <p>Descripción: {{ reparacion.descripcion }}</p>
+    </ion-card-content>
+  </ion-card>
+</div>
+
+<ion-router-outlet></ion-router-outlet>
